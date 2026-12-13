@@ -1,6 +1,6 @@
-# 错误版：add 返回乘积，用来制造测试失败
+# calculator.py
 def add(a, b):
-    return a * b   # 故意写错
+    return a + b
 
 def multiply(a, b):
     return a * b
